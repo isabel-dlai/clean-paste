@@ -29,7 +29,7 @@ struct SettingsView: View {
                 Text("Clean Paste")
                     .font(.headline)
                 Spacer()
-                Link("GitHub", destination: URL(string: "https://github.com/isabelgwara/clean-paste")!)
+                Link("GitHub", destination: URL(string: "https://github.com/isabel-dlai/clean-paste")!)
             }
         }
         .formStyle(.grouped)
